@@ -35,8 +35,8 @@
             <h1>Building Resilient<br><em>.NET Architectures</em></h1>
             <p class="hero-text">
               I'm Abdelrahman Anwar, a backend engineer specializing in robust, scalable systems
-              using C# and .NET. I design clean APIs, optimize database performance, and build
-              infrastructure that handles complexity with precision. Let's engineer something robust.
+              using C# and .NET, and I can ship the frontend too with React and Angular. I design clean APIs,
+              optimize database performance, and build infrastructure that handles complexity with precision. Let's engineer something robust.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#projects"><span>‹›</span> View Projects</a>
@@ -47,8 +47,8 @@
             <div class="eyebrow">CORE STACK</div>
             <div class="tag-row">
               <span class="tag">C#</span>
-              <span class="tag">.NET Core</span>
-              <span class="tag">SQL Server</span>
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">PostgreSQL</span>
               <span class="tag">Docker</span>
             </div>
           </div>
@@ -70,7 +70,7 @@
           <article class="metric-card">
             <div class="metric-top"><span class="metric-icon">◉</span><span>domains</span></div>
             <strong>Multi</strong>
-            <p>ERP, e-commerce, e-learning, CRM, marketplace &amp; driver hailing.</p>
+            <p>Government, HR &amp; payroll, healthcare, ERP, e-commerce, e-learning, CRM, marketplace &amp; driver hailing.</p>
           </article>
           <article class="metric-card">
             <div class="metric-top"><span class="metric-icon">♧</span><span>ownership</span></div>
@@ -103,14 +103,19 @@
                 </span>
               </div>
               <ul class="experience-copy">
-                <li>Designed and implemented a Hiring service within an ERP microservices ecosystem, including a dynamic approval workflow integrated with an external HR service to support configurable, organization-based approval chains.</li>
-                <li>Stabilized critical production government systems (CAC, APA, SLA) by resolving high-priority bugs and improving reliability under live conditions.</li>
+                <li>Designed and built a Hiring microservice end-to-end in a .NET microservices HR platform: database schema, unlimited multi-level approvals routed by administrative role (not fixed users), rejection/re-submission flow and external HR service integration. It has processed dozens of job postings and thousands of applicants.</li>
+                <li>Designed and built the payroll run and calculation engine: payroll periods, historical records, deductions, overtime, taxes, insurance, rounding/precision, recalculation and finalization/locking; integrated with HR, attendance and SSO services. Currently in final testing before rollout.</li>
+                <li>Extended an Elasticsearch-based audit log to the Egyptian Engineers Syndicate platform (national professional body), recording the full history of user actions for compliance.</li>
+                <li>Fixed high-priority production bugs and performance issues across 4 national government systems (judicial and professional bodies) serving hundreds of thousands of users and millions of registered accounts; eliminated N+1 queries and fixed service-to-service failures.</li>
+                <li>Worked across the stack when needed: extended the Angular frontend (new fields, forms, buttons and screens, API integration) for new backend features, using AI-assisted development.</li>
+                <li>Independently drove backend features from requirements discovery through solution design, database modeling, implementation and delivery; regularly supported junior engineers and interns with technical guidance.</li>
               </ul>
               <div class="tag-row compact">
                 <span class="tag">C#</span>
                 <span class="tag">ASP.NET Core</span>
                 <span class="tag">Microservices</span>
-                <span class="tag">ERP</span>
+                <span class="tag">Elasticsearch</span>
+                <span class="tag">Angular</span>
               </div>
             </article>
           </li>
@@ -129,10 +134,10 @@
                 </span>
               </div>
               <ul class="experience-copy">
-                <li>Took full ownership of multiple backend modules within Talgaha, a large-scale legacy platform covering POS, e-commerce, delivery tracking, and operations.</li>
-                <li>Built a Delivery service from scratch with real-time driver tracking via SignalR and full mobile app integration.</li>
+                <li>Owned the entire backend of Talgaha, a retail platform (POS, e-commerce, delivery, operations) onboarded by 10+ businesses; active clients managed catalogs of thousands of products, with traffic mainly from POS orders.</li>
+                <li>Built a delivery service from scratch with real-time driver tracking (SignalR) and mobile app APIs.</li>
                 <li>Designed and implemented a mini ERP module covering chart of accounts, journal entries, and financial reporting, integrated with clients, suppliers, inventory, and payroll.</li>
-                <li>Led backend development for an e-learning platform, including RBAC, content and exam management, OTP-based enrollment, and online payment integration (Clickpay.sa).</li>
+                <li>Led backend development for Al-Mawared, an e-learning platform with dozens of courses: RBAC, content and exam management, OTP-based enrollment and online payments (ClickPay, Saudi gateway).</li>
                 <li>Designed scalable SQL Server schema and delivered RESTful APIs with real-time communication via ASP.NET Core.</li>
                 <li>Contributed to requirements analysis, solution design, and sprint planning alongside product and frontend teams.</li>
                 <li>Deployed and maintained multiple production systems using Plesk.</li>
@@ -160,8 +165,8 @@
                 </span>
               </div>
               <ul class="experience-copy">
-                <li>Integrated a secure payment gateway (Sadad) into a construction equipment rental platform.</li>
-                <li>Refactored a critical report generation pipeline, cutting execution time from several seconds (with intermittent timeouts) down to milliseconds.</li>
+                <li>Integrated the Sadad online payment gateway into a construction equipment rental platform.</li>
+                <li>Cut a critical report&rsquo;s generation time from 20+ seconds (with frequent timeouts) to ~250 ms on average (80x faster) by eliminating N+1 queries.</li>
                 <li>Resolved production bugs under live conditions, improving system reliability for end users.</li>
               </ul>
               <div class="tag-row compact">
@@ -179,21 +184,54 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-heading">
-          <h2>Engineering Projects</h2>
-          <p>A selection of robust backend systems and architectural solutions built with .NET and modern infrastructure.</p>
+          <h2>Freelance Projects</h2>
+          <p>Products I built for clients outside my full-time roles, from backend architecture to deployment.</p>
         </div>
 
         <div class="projects-list">
           <article class="project-card project-wide">
             <div class="project-header">
               <div>
-                <span class="date">2025 - Present</span>
+                <span class="date">Sep 2026 – Present</span>
+                <h3>RedClinic</h3>
+                <p>Multi-Tenant Clinic Management SaaS (Full-Stack, pre-launch)</p>
+              </div>
+            </div>
+            <ul>
+              <li>Built the whole product solo in about 10 weeks (113 commits) using an AI-agent workflow (Claude Code, Codex), owning the architecture, code review and testing. Arabic-first with right-to-left layout and English support, built for Egyptian clinics. Pre-launch, running as a demo environment.</li>
+              <li>Backend: a .NET 10 modular monolith with vertical feature slices: 16 bounded-context modules (Identity, Tenancy, Patients, Clinical, Scheduling, Financial, Catalogue, Audit, …) and 158 API endpoints on ASP.NET Core minimal APIs, using raw Npgsql (no ORM, no MediatR). About 25k lines of C#.</li>
+              <li>Frontend: 4 separate React 19 + TypeScript portals in an npm-workspaces monorepo with a shared package and a custom import-boundary checker. Includes light/dark themes and a design system with its own tokens. About 18k lines of TypeScript/TSX.
+                <ul>
+                  <li><strong>Admin:</strong> dashboard, staff and custom roles (permission matrix), branches and departments, doctor profiles, schedules, patients, till approvals and safes, audit logs, active staff sessions.</li>
+                  <li><strong>Employee (reception/cashier):</strong> today&rsquo;s appointments, check-in, queue tickets, booking, patient registration, invoices, cash checkout and receipts, till open/close/handover, lab results entry.</li>
+                  <li><strong>Doctor:</strong> my day, live queue (call next, skip/rejoin), consultation with autosaved SOAP notes, ICD-10 diagnoses, prescriptions, lab/imaging orders, visit signing, results review.</li>
+                  <li><strong>Patient:</strong> phone login, upcoming and past appointments, live queue ticket with estimated wait, prescriptions and orders issued after each visit.</li>
+                </ul>
+              </li>
+              <li>Appointment and live queue engine: availability calculated on the server from weekly schedules, exceptions and holidays; database-level overlap constraints prevent double booking; check-in creates daily queue tickets with late-arrival placement, call next, skip/rejoin and wait estimates, shown live to reception, the doctor and the patient.</li>
+              <li>Doctor consultation workflow: SOAP notes with autosave, ICD-10 coded diagnoses (12,221 WHO codes), prescriptions from a 25,065-item Egyptian medication catalogue, and lab/imaging orders. Signing a visit issues prescriptions and orders to the patient portal; results support critical-value handover and acknowledgement.</li>
+              <li>Billing and cash control: invoices with server-priced lines, cash payments with numbered receipts, and till sessions (open, close with physical count and variance reason, approval by a separate person, handover to a safe ledger). Every step is idempotent and audited.</li>
+              <li>Multi-tenant security: PostgreSQL Row-Level Security with a restricted runtime role, cookie sessions per portal with CSRF protection, server-side permission checks per branch, custom roles, forced password change on first login, account deactivation, session revocation and a full audit trail.</li>
+              <li>Reliability: ETag/If-Match optimistic concurrency, Idempotency-Key protection on money operations and serializable transactions for tenant provisioning. Audit, access and security logs live in partitioned tables with automatic partition creation.</li>
+              <li>Tooling and ops: 33 hand-written SQL migrations applied by a custom migrator with a SHA-256 checksum journal; a CLI to provision tenants and seed permissions and catalogues; xUnit and Playwright end-to-end tests. Self-hosted on an Oracle Cloud Ubuntu VM as a systemd service behind Nginx with Let&rsquo;s Encrypt TLS.</li>
+            </ul>
+            <div class="card-rule"></div>
+            <div class="tag-row compact">
+              <span class="tag active">.NET 10</span><span class="tag">Minimal APIs</span><span class="tag">PostgreSQL 18</span><span class="tag">Row-Level Security</span><span class="tag">Npgsql</span>
+              <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">xUnit</span><span class="tag">Playwright</span><span class="tag">Nginx</span><span class="tag">Oracle Cloud</span><span class="tag">Claude Code</span><span class="tag">Codex</span>
+            </div>
+          </article>
+
+          <article class="project-card project-wide">
+            <div class="project-header">
+              <div>
+                <span class="date">2025 – 2026</span>
                 <h3>Ehjz</h3>
                 <p>Rental &amp; Reservations Marketplace (Backend)</p>
               </div>
             </div>
             <ul>
-              <li>Architected a full generic rental and reservations marketplace backend end-to-end, supporting both vendor and customer workflows.</li>
+              <li>Architected a generic rental and reservations marketplace backend end-to-end for vendor and customer workflows; now live with real vendors.</li>
               <li>Implemented a quote-based negotiation flow with versioned history alongside an instant booking mode with conflict detection (availability rules, exceptions, buffer-time overlaps) backed by a filtered PostgreSQL index.</li>
               <li>Integrated Meilisearch for full-text vendor search with Arabic and English support, using a denormalized document model synced via CQRS command handlers.</li>
               <li>Built an automated notification system with per-action user preferences, a dispatcher/strategy pattern, and a split between an inbox table and a delivery log for tracking.</li>
@@ -209,7 +247,7 @@
           <article class="project-card project-wide">
             <div class="project-header">
               <div>
-                <span class="date">2025 - Present</span>
+                <span class="date">2025 – 2026</span>
                 <h3>QDriven</h3>
                 <p>Driver Hailing App (Qatar)</p>
               </div>
@@ -230,15 +268,15 @@
           <article class="project-card project-wide">
             <div class="project-header">
               <div>
-                <span class="date">2024 - Present</span>
+                <span class="date">2024 – 2025</span>
                 <h3>CRM System</h3>
                 <p>Meta &amp; TikTok Integration</p>
               </div>
             </div>
             <ul>
-              <li>Designed and built a full-scale CRM with automated lead capture from Meta and TikTok via webhooks, and dynamic distribution logic across sales teams.</li>
+              <li>Designed and built a CRM that captures ~4,000 leads/day from Meta and TikTok via webhooks and distributes them automatically across a sales team of dozens of agents.</li>
               <li>Enforced role-based lead limits with override options and auto-detachment of inactive leads after 24 hours.</li>
-              <li>Automated Meta/TikTok asset fetching (Pages, Ad Accounts, Subscriptions) and built an order dispatch system routing shipments to J&amp;T or PDC based on area-specific pre-assignments.</li>
+              <li>Automated Meta/TikTok asset syncing (Pages, Ad Accounts, Subscriptions) and built order dispatch that routes shipments to courier companies (J&amp;T, PDC) by area.</li>
               <li>Implemented dynamic pricing and discount rules integrated with the full order-to-shipment workflow.</li>
             </ul>
             <div class="card-rule"></div>
@@ -261,31 +299,31 @@
         <div class="skills-grid">
           <article class="skill-card">
             <div class="skill-title"><span class="skill-icon">‹›</span><h3>Programming Languages</h3></div>
-            <div class="tag-row"><span class="tag active">C#</span><span class="tag active">C</span><span class="tag active">C++</span><span class="tag active">JavaScript</span></div>
+            <div class="tag-row"><span class="tag active">C#</span><span class="tag active">C</span><span class="tag active">C++</span><span class="tag active">SQL</span><span class="tag active">TypeScript</span><span class="tag active">JavaScript</span></div>
           </article>
           <article class="skill-card">
             <div class="skill-title"><span class="skill-icon">◉</span><h3>Databases</h3></div>
-            <div class="tag-row"><span class="tag active">SQL Server</span><span class="tag active">PostgreSQL</span><span class="tag active">PostGIS</span><span class="tag active">MongoDB</span></div>
+            <div class="tag-row"><span class="tag active">SQL Server</span><span class="tag active">PostgreSQL</span><span class="tag active">PostGIS</span><span class="tag active">Row-Level Security</span><span class="tag active">MongoDB</span></div>
           </article>
           <article class="skill-card">
             <div class="skill-title"><span class="skill-icon">♧</span><h3>Architecture &amp; Patterns</h3></div>
-            <div class="tag-row"><span class="tag active">REST APIs</span><span class="tag active">CQRS</span><span class="tag active">Repository Pattern</span><span class="tag active">Clean Architecture</span><span class="tag active">JWT Auth</span><span class="tag active">RBAC</span></div>
+            <div class="tag-row"><span class="tag active">REST APIs</span><span class="tag active">CQRS</span><span class="tag active">Repository Pattern</span><span class="tag active">Clean Architecture</span><span class="tag active">Modular Monolith</span><span class="tag active">Vertical Slices</span><span class="tag active">Multi-Tenancy</span><span class="tag active">JWT Auth</span><span class="tag active">RBAC</span></div>
           </article>
           <article class="skill-card wide">
             <div class="skill-title"><span class="skill-icon">▣</span><h3>Backend</h3></div>
-            <div class="tag-row"><span class="tag active">ASP.NET Core</span><span class="tag active">Entity Framework Core</span><span class="tag active">Identity Framework</span><span class="tag active">LINQ</span><span class="tag active">Hangfire</span><span class="tag active">SignalR</span><span class="tag active">MediatR</span><span class="tag active">XUnit</span></div>
+            <div class="tag-row"><span class="tag active">ASP.NET Core</span><span class="tag active">Entity Framework Core</span><span class="tag active">Identity Framework</span><span class="tag active">LINQ</span><span class="tag active">Hangfire</span><span class="tag active">SignalR</span><span class="tag active">MediatR</span><span class="tag active">Minimal APIs</span><span class="tag active">Npgsql</span><span class="tag active">xUnit</span><span class="tag active">Playwright</span></div>
           </article>
           <article class="skill-card">
             <div class="skill-title"><span class="skill-icon">✣</span><h3>Integrations</h3></div>
-            <div class="tag-row"><span class="tag active">Kafka</span><span class="tag active">RabbitMQ</span><span class="tag active">Webhooks</span><span class="tag active">Elastic Search</span><span class="tag active">Meilisearch</span><span class="tag active">Meta / TikTok</span><span class="tag active">Payment Gateways</span></div>
+            <div class="tag-row"><span class="tag active">Kafka</span><span class="tag active">RabbitMQ</span><span class="tag active">Webhooks</span><span class="tag active">Elasticsearch</span><span class="tag active">Meilisearch</span><span class="tag active">Meta / TikTok</span><span class="tag active">Payment Gateways</span></div>
           </article>
           <article class="skill-card">
             <div class="skill-title"><span class="skill-icon">⌁</span><h3>Cloud &amp; DevOps</h3></div>
-            <div class="tag-row"><span class="tag active">Docker</span><span class="tag active">Git / GitHub</span><span class="tag active">Plesk</span><span class="tag active">Firebase</span><span class="tag active">AWS (Familiar)</span><span class="tag active">Azure (Familiar)</span></div>
+            <div class="tag-row"><span class="tag active">Docker</span><span class="tag active">Linux (Ubuntu)</span><span class="tag active">Nginx</span><span class="tag active">Oracle Cloud</span><span class="tag active">Let&rsquo;s Encrypt</span><span class="tag active">Git / GitHub</span><span class="tag active">Plesk</span><span class="tag active">Firebase</span><span class="tag active">AWS (Familiar)</span><span class="tag active">Azure (Familiar)</span></div>
           </article>
           <article class="skill-card wide">
-            <div class="skill-title"><span class="skill-icon">▤</span><h3>Frontend (Basics)</h3></div>
-            <div class="tag-row"><span class="tag active">HTML</span><span class="tag active">CSS</span><span class="tag active">JavaScript</span><span class="tag active">Bootstrap</span><span class="tag active">Angular</span></div>
+            <div class="skill-title"><span class="skill-icon">▤</span><h3>Frontend &amp; AI Tooling</h3></div>
+            <div class="tag-row"><span class="tag active">HTML</span><span class="tag active">CSS</span><span class="tag active">JavaScript</span><span class="tag active">Bootstrap</span><span class="tag active">Angular</span><span class="tag active">React</span><span class="tag active">TypeScript</span><span class="tag active">Vite</span><span class="tag active">Claude Code &amp; Codex (agentic development)</span></div>
           </article>
         </div>
       </div>
@@ -348,7 +386,7 @@
 
   <footer class="site-footer">
     <div class="container footer-wrap">
-      <div>[root@portfolio ~]# © 2024 Abdelrahman Anwar. All systems operational.</div>
+      <div>[root@portfolio ~]# © 2026 Abdelrahman Anwar. All systems operational.</div>
       <div class="footer-links">
         <a href="https://github.com/abdelrahmen" target="_blank" rel="noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/abdelrahman-anwar/" target="_blank" rel="noreferrer">LinkedIn</a>

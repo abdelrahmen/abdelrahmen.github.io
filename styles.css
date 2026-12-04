@@ -224,3 +224,5 @@ h1 em{font-style:normal;color:var(--accent)}
   .timeline:before{left:5px}
   .footer-links{gap:16px}
 }
+.project-card li ul{margin:10px 0 0;padding-left:18px}
+.project-card li li{margin:0 0 6px}
