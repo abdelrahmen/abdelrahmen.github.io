@@ -19,7 +19,7 @@
         <a href="#education" data-nav="education">Education</a>
         <a href="#contact" data-nav="contact">Contact</a>
       </nav>
-      <a class="cv-btn" id="cvButton" href="assets/Abdelrahman-Anwar-Backend-Engineer.pdf" download="Abdelrahman-Anwar-Backend-Developer.pdf">
+      <a class="cv-btn" id="cvButton" href="assets/Abdelrahman-Anwar-Backend-Engineer.pdf" download="Abdelrahman-Anwar-Backend-Engineer.pdf">
         <span class="icon">↓</span> Download CV
       </a>
       <button class="menu-btn" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -105,6 +105,8 @@
               <ul class="experience-copy">
                 <li>Designed and built a Hiring microservice end-to-end in a .NET microservices HR platform: database schema, unlimited multi-level approvals routed by administrative role (not fixed users), rejection/re-submission flow and external HR service integration. It has processed dozens of job postings and thousands of applicants.</li>
                 <li>Designed and built the payroll run and calculation engine: payroll periods, historical records, deductions, overtime, taxes, insurance, rounding/precision, recalculation and finalization/locking; integrated with HR, attendance and SSO services. Currently in final testing before rollout.</li>
+                <li>Built a Windows desktop monitoring agent (Avalonia) and its backend APIs for the HR platform, in use on 25+ employee devices: single-use pairing codes, heartbeat-based online/offline status, and policy-driven screenshots with optional blurring, permission-checked access and automatic retention cleanup.</li>
+                <li>Made the agent resilient to connection loss with an AES-encrypted offline queue (SQLite), exponential-backoff retries and duplicate-safe uploads.</li>
                 <li>Extended an Elasticsearch-based audit log to the Egyptian Engineers Syndicate platform (national professional body), recording the full history of user actions for compliance.</li>
                 <li>Fixed high-priority production bugs and performance issues across 4 national government systems (judicial and professional bodies) serving hundreds of thousands of users and millions of registered accounts; eliminated N+1 queries and fixed service-to-service failures.</li>
                 <li>Worked across the stack when needed: extended the Angular frontend (new fields, forms, buttons and screens, API integration) for new backend features, using AI-assisted development.</li>
@@ -116,6 +118,7 @@
                 <span class="tag">Microservices</span>
                 <span class="tag">Elasticsearch</span>
                 <span class="tag">Angular</span>
+                <span class="tag">Avalonia</span>
               </div>
             </article>
           </li>
@@ -138,6 +141,7 @@
                 <li>Built a delivery service from scratch with real-time driver tracking (SignalR) and mobile app APIs.</li>
                 <li>Designed and implemented a mini ERP module covering chart of accounts, journal entries, and financial reporting, integrated with clients, suppliers, inventory, and payroll.</li>
                 <li>Led backend development for Al-Mawared, an e-learning platform with dozens of courses: RBAC, content and exam management, OTP-based enrollment and online payments (ClickPay, Saudi gateway).</li>
+                <li>Integrated the OpenAI API into Al-Mawared to automatically score essay answers against model answers and generate exam questions (MCQ, true/false, essay) from lecture content.</li>
                 <li>Designed scalable SQL Server schema and delivered RESTful APIs with real-time communication via ASP.NET Core.</li>
                 <li>Contributed to requirements analysis, solution design, and sprint planning alongside product and frontend teams.</li>
                 <li>Deployed and maintained multiple production systems using Plesk.</li>
@@ -146,6 +150,7 @@
                 <span class="tag">ASP.NET Core</span>
                 <span class="tag">SQL Server</span>
                 <span class="tag">SignalR</span>
+                <span class="tag">OpenAI API</span>
                 <span class="tag">Plesk</span>
               </div>
             </article>
@@ -315,7 +320,7 @@
           </article>
           <article class="skill-card">
             <div class="skill-title"><span class="skill-icon">✣</span><h3>Integrations</h3></div>
-            <div class="tag-row"><span class="tag active">Kafka</span><span class="tag active">RabbitMQ</span><span class="tag active">Webhooks</span><span class="tag active">Elasticsearch</span><span class="tag active">Meilisearch</span><span class="tag active">Meta / TikTok</span><span class="tag active">Payment Gateways</span></div>
+            <div class="tag-row"><span class="tag active">Kafka</span><span class="tag active">RabbitMQ</span><span class="tag active">Webhooks</span><span class="tag active">Elasticsearch</span><span class="tag active">Meilisearch</span><span class="tag active">OpenAI API</span><span class="tag active">Meta / TikTok</span><span class="tag active">Payment Gateways</span></div>
           </article>
           <article class="skill-card">
             <div class="skill-title"><span class="skill-icon">⌁</span><h3>Cloud &amp; DevOps</h3></div>
