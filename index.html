@@ -104,11 +104,11 @@
               </div>
               <ul class="experience-copy">
                 <li>Designed and built a Hiring microservice end-to-end in a .NET microservices HR platform: database schema, unlimited multi-level approvals routed by administrative role (not fixed users), rejection/re-submission flow and external HR service integration. It has processed dozens of job postings and thousands of applicants.</li>
-                <li>Engineered the payroll run and calculation engine: payroll periods, historical records, deductions, overtime, taxes, insurance, rounding/precision, recalculation and finalization/locking; integrated with HR, attendance and SSO services. Currently in final testing before rollout.</li>
+                <li>Engineered the payroll run and calculation engine: payroll periods, historical records, deductions, overtime, taxes, insurance, rounding/precision, recalculation and finalization/locking; connected to the HR, attendance and SSO services. Currently in final testing before rollout.</li>
                 <li>Built a Windows desktop monitoring agent (Avalonia) and its backend APIs for the HR platform, in use on 25+ employee devices: single-use pairing codes, heartbeat-based online/offline status, and policy-driven screenshots with optional blurring, permission-checked access and automatic retention cleanup.</li>
                 <li>Made the agent resilient to connection loss with an AES-encrypted offline queue (SQLite), exponential-backoff retries and duplicate-safe uploads.</li>
                 <li>Extended an Elasticsearch-based audit log to the Egyptian Engineers Syndicate platform (national professional body), recording the full history of user actions for compliance.</li>
-                <li>Fixed high-priority production bugs and performance issues across 4 national government systems (judicial and professional bodies) serving hundreds of thousands of users and millions of registered accounts; eliminated N+1 queries and fixed service-to-service failures.</li>
+                <li>Fixed high-priority production bugs and performance issues across 4 national government systems (judicial and professional bodies) serving hundreds of thousands of users and millions of registered accounts; eliminated N+1 queries and resolved service-to-service failures.</li>
                 <li>Worked across the stack when needed: extended the Angular frontend (new fields, forms, buttons and screens, API integration) for new backend features, using AI-assisted development.</li>
                 <li>Independently drove backend features from requirements discovery through solution design, database modeling, implementation and delivery; regularly supported junior engineers and interns with technical guidance.</li>
               </ul>
@@ -138,8 +138,8 @@
               </div>
               <ul class="experience-copy">
                 <li>Owned the entire backend of Talgaha, a retail platform (POS, e-commerce, delivery, operations) onboarded by 10+ businesses; active clients managed catalogs of thousands of products, with traffic mainly from POS orders.</li>
-                <li>Built a delivery service from scratch with real-time driver tracking (SignalR) and mobile app APIs.</li>
-                <li>Developed a mini ERP module covering chart of accounts, journal entries, and financial reporting, integrated with clients, suppliers, inventory, and payroll.</li>
+                <li>Implemented a delivery service from scratch with real-time driver tracking (SignalR) and mobile app APIs.</li>
+                <li>Developed a mini ERP module covering chart of accounts, journal entries, and financial reporting, linked to clients, suppliers, inventory, and payroll.</li>
                 <li>Led backend development for Al-Mawared, an e-learning platform with dozens of courses: RBAC, content and exam management, OTP-based enrollment and online payments (ClickPay, Saudi gateway).</li>
                 <li>Integrated the OpenAI API into Al-Mawared to automatically score essay answers against model answers and generate exam questions (MCQ, true/false, essay) from lecture content.</li>
                 <li>Designed scalable SQL Server schema and delivered RESTful APIs with real-time communication via ASP.NET Core.</li>
@@ -203,7 +203,7 @@
               </div>
             </div>
             <ul>
-              <li>Built the whole product solo in about 10 weeks (113 commits) using an AI-agent workflow (Claude Code, Codex), owning the architecture, code review and testing. Arabic-first with right-to-left layout and English support, built for Egyptian clinics. Pre-launch, running as a demo environment.</li>
+              <li>Created the whole product solo in about 10 weeks (113 commits) using an AI-agent workflow (Claude Code, Codex), owning the architecture, code review and testing. Arabic-first with right-to-left layout and English support, built for Egyptian clinics. Pre-launch, running as a demo environment.</li>
               <li>Backend: a .NET 10 modular monolith with vertical feature slices: 16 bounded-context modules (Identity, Tenancy, Patients, Clinical, Scheduling, Financial, Catalogue, Audit, …) and 158 API endpoints on ASP.NET Core minimal APIs, using raw Npgsql (no ORM, no MediatR). About 25k lines of C#.</li>
               <li>Frontend: 4 separate React 19 + TypeScript portals in an npm-workspaces monorepo with a shared package and a custom import-boundary checker. Includes light/dark themes and a design system with its own tokens. About 18k lines of TypeScript/TSX.
                 <ul>
@@ -239,8 +239,8 @@
               <li>Architected a generic rental and reservations marketplace backend end-to-end for vendor and customer workflows; now live with real vendors.</li>
               <li>Implemented a quote-based negotiation flow with versioned history alongside an instant booking mode with conflict detection (availability rules, exceptions, buffer-time overlaps) backed by a filtered PostgreSQL index.</li>
               <li>Integrated Meilisearch for full-text vendor search with Arabic and English support, using a denormalized document model synced via CQRS command handlers.</li>
-              <li>Built an automated notification system with per-action user preferences, a dispatcher/strategy pattern, and a split between an inbox table and a delivery log for tracking.</li>
-              <li>Implemented admin analytics including KPI cards, chart endpoints, date filtering, period-over-period comparison, and CSV/PDF export.</li>
+              <li>Added an automated notification system with per-action user preferences, a dispatcher/strategy pattern, and a split between an inbox table and a delivery log for tracking.</li>
+              <li>Created admin analytics including KPI cards, chart endpoints, date filtering, period-over-period comparison, and CSV/PDF export.</li>
             </ul>
             <div class="card-rule"></div>
             <div class="tag-row compact">
@@ -258,9 +258,9 @@
               </div>
             </div>
             <ul>
-              <li>Built the entire backend solo: auth, booking flow, driver-rider matching, real-time tracking, pricing, and admin tooling; later integrated with a mobile app and dashboard built by a second developer.</li>
+              <li>Delivered the full backend solo: auth, booking flow, driver-rider matching, real-time tracking, pricing, and admin tooling; later integrated with a mobile app and dashboard built by a second developer.</li>
               <li>Designed an expanding-radius matching algorithm — the search circle widens over time if no driver accepts, improving match rate without unnecessary noise.</li>
-              <li>Implemented traffic-aware dynamic pricing with a peak-hours multiplier.</li>
+              <li>Introduced traffic-aware dynamic pricing with a peak-hours multiplier.</li>
               <li>Migrated from SQL Server to PostgreSQL with PostGIS for geospatial queries (proximity search, route calculation), also simplifying deployment.</li>
             </ul>
             <div class="card-rule"></div>
@@ -279,10 +279,10 @@
               </div>
             </div>
             <ul>
-              <li>Built an automated lead capture and distribution system that takes in ~4,000 leads/day from Meta and TikTok via webhooks and assigns them across a sales team of dozens of agents.</li>
+              <li>Automated lead capture and distribution for a sales team of dozens of agents, taking in ~4,000 leads/day from Meta and TikTok via webhooks.</li>
               <li>Enforced role-based lead limits with override options and auto-detachment of inactive leads after 24 hours.</li>
               <li>Automated Meta/TikTok asset syncing (Pages, Ad Accounts, Subscriptions) and built order dispatch that routes shipments to courier companies (J&amp;T, PDC) by area.</li>
-              <li>Implemented dynamic pricing and discount rules integrated with the full order-to-shipment workflow.</li>
+              <li>Set up dynamic pricing and discount rules integrated with the full order-to-shipment workflow.</li>
             </ul>
             <div class="card-rule"></div>
             <div class="tag-row compact">
